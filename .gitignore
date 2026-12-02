@@ -1,0 +1,16 @@
+/.catkin/
+/.venv/
+/vendor/
+/data/
+/runs/
+__pycache__/
+*.pyc
+*.whl
+!/2.5.1/rknn_toolkit2-2.5.1-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+*.so
+!/2.5.1/linux/aarch64/librknnrt.so
+!/2.5.1/android/arm64-v8a/librknnrt.so
+*.so.*
+*.bag
+*.rknn
+/models/online/reliability_gray_normalized_fp16_sigmoid3.json

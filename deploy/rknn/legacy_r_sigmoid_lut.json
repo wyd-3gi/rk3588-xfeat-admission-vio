@@ -1,0 +1,8 @@
+{
+  "lut_range": {
+    "sigmoid": {
+      "start": -6.31,
+      "end": 6.31
+    }
+  }
+}
